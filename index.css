@@ -1,0 +1,112 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+body {
+  background-color: #ededed;
+}
+
+/* Typography */
+
+h1 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+.comment-section {
+  padding: 0 1em 1em;
+}
+
+.likes {
+  font-weight: 700;
+}
+
+p {
+  font-size: 1rem;
+  margin: 0 0 0.75em;
+}
+
+.username-comment {
+  font-weight: 700;
+}
+
+/* Layout */
+
+section {
+  background-color: #ffffff;
+  margin-bottom: 2em;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+  border-bottom: 1px solid #c6c6c6;
+  background-color: #ffffff;
+}
+
+.logo {
+  max-width: 150px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 0.437em;
+  padding: 1em;
+}
+
+.avatar-img {
+  border-radius: 50%;
+  max-width: 3.2em;
+  max-height: 3.2em;
+}
+
+.post-img {
+  width: 100%;
+}
+
+.btn {
+  max-width: 35px;
+  max-height: 35px;
+  margin: 1em 10px 0.5em;
+}
+
+.btn:hover,
+.btn:active {
+  opacity: 0.5;
+}
+
+@media screen and (width > 40em) {
+  .wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .logo {
+    max-width: 199px;
+    max-height: 95px;
+  }
+
+  h1 {
+    font-size: 1.25em;
+  }
+
+  h2 {
+    font-size: 1.125em;
+  }
+
+  p {
+    font-size: 1.25rem;
+  }
+}
